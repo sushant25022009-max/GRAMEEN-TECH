@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grameen Tech Gurukul</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #f7faf7;
+      color: #1a3b1a;
+      scroll-behavior: smooth;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #ffffffcc;
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      padding: 1rem 2rem;
+      border-bottom: 1px solid #cde2cd;
+    }
+    nav h1 {
+      color: #137d2d;
+      font-weight: bold;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.5rem;
+    }
+    nav a {
+      text-decoration: none;
+      color: #1b411b;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #1b8c3b;
+    }
+    .hero {
+      padding: 5rem 2rem;
+      text-align: center;
+      background: linear-gradient(to right, #e9f7ee, #ffffff);
+      animation: fadeIn 1.5s ease;
+    }
+    .hero h2 {
+      color: #137d2d;
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      color: #244824;
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+    .btn {
+      padding: 0.8rem 1.5rem;
+      background: #137d2d;
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      margin: 0.5rem;
+      display: inline-block;
+    }
+    .btn-outline {
+      border: 2px solid #137d2d;
+      color: #137d2d;
+      background: none;
+    }
+    section {
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h3 {
+      color: #137d2d;
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      padding: 1rem;
+      transition: transform 0.3s ease;
+    }
+    .card:hover { transform: translateY(-5px); }
+    footer {
+      background: #102410;
+      color: #dcebdc;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+    @keyframes fadeIn {
+      from {opacity:0; transform: translateY(30px);}
+      to {opacity:1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>Grameen Tech Gurukul</h1>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#innovations">Innovations</a></li>
+      <li><a href="#impact">Impact</a></li>
+      <li><a href="#donate">Donate</a></li>
+      <li><a href="login.html" class="btn">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Tech in Every Village — Future in Every Hand</h2>
+    <p>AI-powered Smart Innovation Labs in schools and community centers, enabling rural students to solve local problems using technology and creativity.</p>
+    <a href="#get-involved" class="btn">Join the Movement</a>
+    <a href="#impact" class="btn btn-outline">View Impact</a>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h3>About</h3>
+    <p>Our mission is to empower rural youth with hands-on technology, practical skills, and mentorship so they can build localized solutions and launch community startups.</p>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how">
+    <h3>How It Works</h3>
+    <div class="card-grid">
+      <div class="card"><h4>Setup</h4><p>Solar-powered Tech Gurukul Lab in each school or community center.</p></div>
+      <div class="card"><h4>Learning</h4><p>AI-based app for coding, robotics, and design.</p></div>
+      <div class="card"><h4>Innovation</h4><p>Students identify local problems and prototype solutions.</p></div>
+      <div class="card"><h4>Showcase</h4><p>Projects presented at Innovation Melas to connect with mentors.</p></div>
+    </div>
+  </section>
+
+  <!-- Innovations -->
+  <section id="innovations">
+    <h3>Student Innovations</h3>
+    <div class="card-grid">
+      <div class="card"><h4>Smart Irrigation Timer</h4><p>Reduces water waste using automated irrigation from scrap.</p></div>
+      <div class="card"><h4>Solar Bamboo Lamp</h4><p>Eco-friendly lamp using e-waste and bamboo.</p></div>
+      <div class="card"><h4>Motion Sensor Alarm</h4><p>Low-cost alarm from recycled parts.</p></div>
+    </div>
+  </section>
+
+  <!-- Impact -->
+  <section id="impact">
+    <h3>Our Impact</h3>
+    <div class="card-grid">
+      <div class="card"><h4>12+</h4><p>Gurukul Labs</p></div>
+      <div class="card"><h4>480+</h4><p>Students Trained</p></div>
+      <div class="card"><h4>86+</h4><p>Projects Built</p></div>
+      <div class="card"><h4>24+</h4><p>Villages Reached</p></div>
+    </div>
+  </section>
+
+  <!-- Donate -->
+  <section id="donate">
+    <h3>Support & Donate</h3>
+    <p>Help fund hardware kits, solar setups, or innovation events for students.</p>
+    <a href="#" class="btn">Donate Now</a>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h3>Contact</h3>
+    <p>Email: example@email.com | Phone: +91-XXXXXXXXXX</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Grameen Tech Gurukul — Empowering Rural Innovation
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

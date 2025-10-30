@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teacher Dashboard | GTG</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      background: linear-gradient(to right, #f3faf4, #ffffff);
+      font-family: 'Segoe UI', sans-serif;
+      color: #1a3b1a;
+      margin: 0;
+      animation: fadeIn 1s ease;
+    }
+    header {
+      background: #137d2d;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header a {
+      color: white;
+      text-decoration: none;
+      background: #fff3;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+    }
+    section {
+      padding: 2rem;
+    }
+    h2 { color: #137d2d; }
+    .grid {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      padding: 1rem;
+      transition: transform 0.3s ease;
+    }
+    .card:hover { transform: translateY(-5px); }
+    footer {
+      background: #102410;
+      color: #cfe8cf;
+      text-align: center;
+      padding: 1rem;
+    }
+    input, textarea {
+      width: 100%;
+      margin-top: 0.5rem;
+      padding: 0.8rem;
+      border: 1px solid #cde2cd;
+      border-radius: 8px;
+    }
+    .btn {
+      background: #137d2d;
+      color: #fff;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 1rem;
+    }
+    @keyframes fadeIn {
+      from {opacity:0; transform:translateY(30px);}
+      to {opacity:1; transform:translateY(0);}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Teacher Dashboard</h1>
+    <a href="login.html">Logout</a>
+  </header>
+
+  <section>
+    <h2>Upload Learning Materials</h2>
+    <form>
+      <input type="text" placeholder="Title" required />
+      <textarea rows="4" placeholder="Description"></textarea>
+      <input type="file" />
+      <button class="btn">Upload</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Track Student Progress</h2>
+    <div class="grid">
+      <div class="card"><h4>Ananya Singh</h4><p>Progress: 80%</p></div>
+      <div class="card"><h4>Rahul Verma</h4><p>Progress: 65%</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Weekly Tests</h2>
+    <form>
+      <input type="text" placeholder="Test Name" />
+      <textarea rows="3" placeholder="Questions / Instructions"></textarea>
+      <button class="btn">Publish Test</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 Grameen Tech Gurukul | Teacher Portal
+  </footer>
+</body>
+</html>
